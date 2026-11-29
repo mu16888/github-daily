@@ -213,13 +213,22 @@
           "status": "published"
         }
       }
+    },
+    "anefzaoui/misterdownloadmanager": {
+      "first_date": "2026-11-29",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2110425873371480274",
+          "at": "2026-11-29T09:32:40+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-11-28",
+    "last_dispatched": "2026-11-29",
     "last_mode": "live",
     "history": [
-      "2026-11-15",
       "2026-11-16",
       "2026-11-17",
       "2026-11-18",
@@ -232,7 +241,8 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ]
   }
 }
