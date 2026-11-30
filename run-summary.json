@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,41 +11,41 @@
   },
   "drafts": [
     {
-      "repo": "anefzaoui/misterdownloadmanager",
-      "title": "misterdownloadmanager 适用边界：什么时候能用，什么时候别碰",
+      "repo": "kornia/kornia",
+      "title": "kornia 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "开源项目 misterdownloadmanager，主要解决哪类麻烦",
-        "juejin": "misterdownloadmanager 的 GPL-3.0 与依赖，决定它能不能进生产",
-        "csdn": "misterdownloadmanager 的「纯 Rust 实现」：前提、代价与回滚"
+        "zhihu": "开源工具 kornia，适合哪些场景",
+        "juejin": "kornia 的 Apache-2.0 与依赖，决定它能不能进生产",
+        "csdn": "kornia 避坑：「md / html / toml 格式支持」有前提，别只看功能"
       },
       "keywords": [
-        "Rust"
+        "Python"
       ],
-      "score": 10,
+      "score": 11,
       "files": [
-        "drafts/2026-11-29/anefzaoui__misterdownloadmanager.md",
-        "drafts/2026-11-29/anefzaoui__misterdownloadmanager.html",
-        "drafts/2026-11-29/rewrite/anefzaoui__misterdownloadmanager.zhihu.md",
-        "drafts/2026-11-29/rewrite/anefzaoui__misterdownloadmanager.juejin.md",
-        "drafts/2026-11-29/rewrite/anefzaoui__misterdownloadmanager.csdn.md",
-        "drafts/2026-11-29/rewrite/anefzaoui__misterdownloadmanager.wechat.md",
-        "drafts/2026-11-29/rewrite/anefzaoui__misterdownloadmanager.toutiao.md"
+        "drafts/2026-11-30/kornia__kornia.md",
+        "drafts/2026-11-30/kornia__kornia.html",
+        "drafts/2026-11-30/rewrite/kornia__kornia.zhihu.md",
+        "drafts/2026-11-30/rewrite/kornia__kornia.juejin.md",
+        "drafts/2026-11-30/rewrite/kornia__kornia.csdn.md",
+        "drafts/2026-11-30/rewrite/kornia__kornia.wechat.md",
+        "drafts/2026-11-30/rewrite/kornia__kornia.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-11-29"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-11-30"
       },
       "rewrite_guard_ok": true
     }
@@ -54,8 +54,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2110425873371480274",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2110425873371480274 | articles/drafts http=200 | articles/2110425873371480274/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2110805730110587894",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2110805730110587894 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
