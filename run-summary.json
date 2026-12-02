@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,41 +11,39 @@
   },
   "drafts": [
     {
-      "repo": "langbot-app/LangBot",
-      "title": "LangBot 适用边界：什么时候能用，什么时候别碰",
+      "repo": "open-jarvis/OpenJarvis",
+      "title": "OpenJarvis 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "热门开源项目 LangBot，做什么用",
-        "juejin": "LangBot 更新到 2026-12-01，旧的接入结论要重算",
-        "csdn": "LangBot 避坑：「MCP server 接口」有前提，别只看功能"
+        "zhihu": "被收藏 19934 次的开源项目，能做什么",
+        "juejin": "把 OpenJarvis 换掉的成本，比装它的成本高多少",
+        "csdn": "OpenJarvis 的 Python 实现，决定了哪些场景用不上"
       },
-      "keywords": [
-        "大模型"
-      ],
-      "score": 10,
+      "keywords": [],
+      "score": 16,
       "files": [
-        "drafts/2026-12-01/langbot-app__LangBot.md",
-        "drafts/2026-12-01/langbot-app__LangBot.html",
-        "drafts/2026-12-01/rewrite/langbot-app__LangBot.zhihu.md",
-        "drafts/2026-12-01/rewrite/langbot-app__LangBot.juejin.md",
-        "drafts/2026-12-01/rewrite/langbot-app__LangBot.csdn.md",
-        "drafts/2026-12-01/rewrite/langbot-app__LangBot.wechat.md",
-        "drafts/2026-12-01/rewrite/langbot-app__LangBot.toutiao.md"
+        "drafts/2026-12-02/open-jarvis__OpenJarvis.md",
+        "drafts/2026-12-02/open-jarvis__OpenJarvis.html",
+        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.zhihu.md",
+        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.juejin.md",
+        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.csdn.md",
+        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.wechat.md",
+        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-01"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-02"
       },
       "rewrite_guard_ok": true
     }
@@ -54,8 +52,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2111281029994566953",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2111281029994566953 | articles/drafts http=200 | articles/2111281029994566953/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2111723061154145227",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2111723061154145227 | articles/drafts http=200 | articles/2111723061154145227/topics http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
