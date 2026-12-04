@@ -253,13 +253,22 @@
           "status": "published"
         }
       }
+    },
+    "Tracer-Cloud/opensre": {
+      "first_date": "2026-12-04",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2112133092504817773",
+          "at": "2026-12-04T02:36:32+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-02",
+    "last_dispatched": "2026-12-04",
     "last_mode": "live",
     "history": [
-      "2026-11-19",
       "2026-11-20",
       "2026-11-21",
       "2026-11-22",
@@ -272,7 +281,8 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-04"
     ]
   }
 }

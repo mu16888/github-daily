@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,39 +11,42 @@
   },
   "drafts": [
     {
-      "repo": "open-jarvis/OpenJarvis",
-      "title": "OpenJarvis 适用边界：什么时候能用，什么时候别碰",
+      "repo": "Tracer-Cloud/opensre",
+      "title": "opensre 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "被收藏 19934 次的开源项目，能做什么",
-        "juejin": "把 OpenJarvis 换掉的成本，比装它的成本高多少",
-        "csdn": "OpenJarvis 的 Python 实现，决定了哪些场景用不上"
+        "zhihu": "opensre 是什么，能拿来做什么",
+        "juejin": "opensre 更新到 2026-12-04，旧的接入结论要重算",
+        "csdn": "opensre 的 Python 实现，决定了哪些场景用不上"
       },
-      "keywords": [],
-      "score": 16,
+      "keywords": [
+        "命令行工具",
+        "大模型"
+      ],
+      "score": 13,
       "files": [
-        "drafts/2026-12-02/open-jarvis__OpenJarvis.md",
-        "drafts/2026-12-02/open-jarvis__OpenJarvis.html",
-        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.zhihu.md",
-        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.juejin.md",
-        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.csdn.md",
-        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.wechat.md",
-        "drafts/2026-12-02/rewrite/open-jarvis__OpenJarvis.toutiao.md"
+        "drafts/2026-12-04/Tracer-Cloud__opensre.md",
+        "drafts/2026-12-04/Tracer-Cloud__opensre.html",
+        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.zhihu.md",
+        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.juejin.md",
+        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.csdn.md",
+        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.wechat.md",
+        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "takeaway_list",
-        "hook_type": "清单 / 实操",
-        "opening_index": 2,
+        "id": "before_after",
+        "hook_type": "前后对比",
+        "opening_index": 1,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "first_step",
           "boundary",
+          "first_step",
           "labels"
         ],
-        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-02"
+        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-04"
       },
       "rewrite_guard_ok": true
     }
@@ -52,8 +55,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2111723061154145227",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2111723061154145227 | articles/drafts http=200 | articles/2111723061154145227/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2112133092504817773",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2112133092504817773 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
