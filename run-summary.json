@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,42 +11,42 @@
   },
   "drafts": [
     {
-      "repo": "Tracer-Cloud/opensre",
-      "title": "opensre 适用边界：什么时候能用，什么时候别碰",
+      "repo": "a2ui-project/a2ui",
+      "title": "a2ui 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "opensre 是什么，能拿来做什么",
-        "juejin": "opensre 更新到 2026-12-04，旧的接入结论要重算",
-        "csdn": "opensre 的 Python 实现，决定了哪些场景用不上"
+        "zhihu": "这个开源项目叫 a2ui，先看用途",
+        "juejin": "把 a2ui 换掉的成本，比装它的成本高多少",
+        "csdn": "a2ui 适用边界：什么场景能用，什么场景别碰"
       },
       "keywords": [
-        "命令行工具",
-        "大模型"
+        "大模型",
+        "MCP"
       ],
-      "score": 13,
+      "score": 10,
       "files": [
-        "drafts/2026-12-04/Tracer-Cloud__opensre.md",
-        "drafts/2026-12-04/Tracer-Cloud__opensre.html",
-        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.zhihu.md",
-        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.juejin.md",
-        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.csdn.md",
-        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.wechat.md",
-        "drafts/2026-12-04/rewrite/Tracer-Cloud__opensre.toutiao.md"
+        "drafts/2026-12-05/a2ui-project__a2ui.md",
+        "drafts/2026-12-05/a2ui-project__a2ui.html",
+        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.zhihu.md",
+        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.juejin.md",
+        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.csdn.md",
+        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.wechat.md",
+        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-04"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-05"
       },
       "rewrite_guard_ok": true
     }
@@ -55,8 +55,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2112133092504817773",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2112133092504817773 | articles/drafts http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2112605626190897885",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2112605626190897885 | articles/drafts http=200 | articles/2112605626190897885/topics http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],

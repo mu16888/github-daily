@@ -263,13 +263,22 @@
           "status": "published"
         }
       }
+    },
+    "a2ui-project/a2ui": {
+      "first_date": "2026-12-05",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2112605626190897885",
+          "at": "2026-12-05T09:54:14+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-04",
+    "last_dispatched": "2026-12-05",
     "last_mode": "live",
     "history": [
-      "2026-11-20",
       "2026-11-21",
       "2026-11-22",
       "2026-11-23",
@@ -282,7 +291,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ]
   }
 }
