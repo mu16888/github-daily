@@ -273,13 +273,22 @@
           "status": "published"
         }
       }
+    },
+    "nexu-io/openmotion": {
+      "first_date": "2026-12-06",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2112962438018736498",
+          "at": "2026-12-06T09:32:04+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-05",
+    "last_dispatched": "2026-12-06",
     "last_mode": "live",
     "history": [
-      "2026-11-21",
       "2026-11-22",
       "2026-11-23",
       "2026-11-24",
@@ -292,7 +301,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06"
     ]
   }
 }

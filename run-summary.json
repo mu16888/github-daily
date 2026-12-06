@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,42 +11,44 @@
   },
   "drafts": [
     {
-      "repo": "a2ui-project/a2ui",
-      "title": "a2ui 适用边界：什么时候能用，什么时候别碰",
+      "repo": "nexu-io/openmotion",
+      "title": "openmotion 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "这个开源项目叫 a2ui，先看用途",
-        "juejin": "把 a2ui 换掉的成本，比装它的成本高多少",
-        "csdn": "a2ui 适用边界：什么场景能用，什么场景别碰"
+        "zhihu": "开源项目 openmotion，主要解决哪类麻烦",
+        "juejin": "把 openmotion 换掉的成本，比装它的成本高多少",
+        "csdn": "openmotion 的「不用 manual 的实现」：前提、代价与回滚"
       },
       "keywords": [
-        "大模型",
-        "MCP"
+        "AI",
+        "JavaScript",
+        "MCP",
+        "TypeScript"
       ],
-      "score": 10,
+      "score": 13,
       "files": [
-        "drafts/2026-12-05/a2ui-project__a2ui.md",
-        "drafts/2026-12-05/a2ui-project__a2ui.html",
-        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.zhihu.md",
-        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.juejin.md",
-        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.csdn.md",
-        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.wechat.md",
-        "drafts/2026-12-05/rewrite/a2ui-project__a2ui.toutiao.md"
+        "drafts/2026-12-06/nexu-io__openmotion.md",
+        "drafts/2026-12-06/nexu-io__openmotion.html",
+        "drafts/2026-12-06/rewrite/nexu-io__openmotion.zhihu.md",
+        "drafts/2026-12-06/rewrite/nexu-io__openmotion.juejin.md",
+        "drafts/2026-12-06/rewrite/nexu-io__openmotion.csdn.md",
+        "drafts/2026-12-06/rewrite/nexu-io__openmotion.wechat.md",
+        "drafts/2026-12-06/rewrite/nexu-io__openmotion.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "takeaway_list",
-        "hook_type": "清单 / 实操",
-        "opening_index": 2,
+        "id": "judgement_first",
+        "hook_type": "判断 / 冲突",
+        "opening_index": 0,
         "sections": [
           "judgement",
           "what",
-          "takeaway",
-          "first_step",
           "boundary",
+          "first_step",
+          "takeaway",
           "labels"
         ],
-        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-05"
+        "source_query": "created:>{since} stars:{stars_min}..{stars_max} archived:false fork:false",
+        "date": "2026-12-06"
       },
       "rewrite_guard_ok": true
     }
@@ -55,8 +57,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2112605626190897885",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2112605626190897885 | articles/drafts http=200 | articles/2112605626190897885/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2112962438018736498",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2112962438018736498 | articles/drafts http=200 | articles/2112962438018736498/topics http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
