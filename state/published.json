@@ -283,13 +283,22 @@
           "status": "published"
         }
       }
+    },
+    "thesysdev/openui": {
+      "first_date": "2026-12-07",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2113341027033601882",
+          "at": "2026-12-07T10:36:28+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-06",
+    "last_dispatched": "2026-12-07",
     "last_mode": "live",
     "history": [
-      "2026-11-22",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -302,7 +311,8 @@
       "2026-12-02",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ]
   }
 }
