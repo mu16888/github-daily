@@ -293,13 +293,22 @@
           "status": "published"
         }
       }
+    },
+    "ahmedkhaleel2004/gitdiagram": {
+      "first_date": "2026-12-08",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2113731358715663817",
+          "at": "2026-12-08T12:27:30+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-07",
+    "last_dispatched": "2026-12-08",
     "last_mode": "live",
     "history": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
@@ -312,7 +321,8 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ]
   }
 }

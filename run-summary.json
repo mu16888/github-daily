@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,43 +11,42 @@
   },
   "drafts": [
     {
-      "repo": "thesysdev/openui",
-      "title": "openui 适用边界：什么时候能用，什么时候别碰",
+      "repo": "ahmedkhaleel2004/gitdiagram",
+      "title": "gitdiagram 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "openui 做了什么，谁会用到它",
-        "juejin": "openui 更新到 2026-12-07，旧的接入结论要重算",
-        "csdn": "openui 的 TypeScript 实现，决定了哪些场景用不上"
+        "zhihu": "开源项目 gitdiagram，主要解决哪类麻烦",
+        "juejin": "gitdiagram 更新到 2026-12-07，旧的接入结论要重算",
+        "csdn": "gitdiagram 的 TypeScript 实现，决定了哪些场景用不上"
       },
       "keywords": [
         "AI",
-        "JavaScript",
         "大模型"
       ],
-      "score": 13,
+      "score": 10,
       "files": [
-        "drafts/2026-12-07/thesysdev__openui.md",
-        "drafts/2026-12-07/thesysdev__openui.html",
-        "drafts/2026-12-07/rewrite/thesysdev__openui.zhihu.md",
-        "drafts/2026-12-07/rewrite/thesysdev__openui.juejin.md",
-        "drafts/2026-12-07/rewrite/thesysdev__openui.csdn.md",
-        "drafts/2026-12-07/rewrite/thesysdev__openui.wechat.md",
-        "drafts/2026-12-07/rewrite/thesysdev__openui.toutiao.md"
+        "drafts/2026-12-08/ahmedkhaleel2004__gitdiagram.md",
+        "drafts/2026-12-08/ahmedkhaleel2004__gitdiagram.html",
+        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.zhihu.md",
+        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.juejin.md",
+        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.csdn.md",
+        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.wechat.md",
+        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-07"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-08"
       },
       "rewrite_guard_ok": true
     }
@@ -56,8 +55,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2113341027033601882",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2113341027033601882 | articles/drafts http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2113731358715663817",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2113731358715663817 | articles/drafts http=200 | articles/2113731358715663817/topics http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
