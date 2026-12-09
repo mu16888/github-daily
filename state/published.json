@@ -303,13 +303,22 @@
           "status": "published"
         }
       }
+    },
+    "wrong-nebula/sculta": {
+      "first_date": "2026-12-09",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2114114036547822547",
+          "at": "2026-12-09T13:48:08+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-08",
+    "last_dispatched": "2026-12-09",
     "last_mode": "live",
     "history": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -322,7 +331,8 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
     ]
   }
 }

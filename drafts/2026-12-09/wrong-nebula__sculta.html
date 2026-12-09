@@ -1,0 +1,47 @@
+<h1>sculta 适用边界：什么时候能用，什么时候别碰</h1>
+<p>sculta 在 GitHub 上给自己的简介是「A 1.2 MB pure-Rust 3D modeling engine for AI agents, an inde」，14882 Star 的开源项目。仓库标签里有 MCP、Rust。要不要装，先看它解决什么问题跟你对不对得上。</p>
+<h2>它解决什么问题</h2>
+<p>仓库说明没专门写「为什么要做这个」，能看的只有作者自己那几句话。</p>
+<p>说明开头是这么写的。</p>
+<blockquote><p><strong>A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.</strong></p></blockquote>
+<blockquote><p>Sculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle <code>bpy</code> scripting for a compact declarative pipe language (<code>Sculta-Pipe</code>), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.</p></blockquote>
+<p>仓库简介就一句。</p>
+<blockquote><p>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</p></blockquote>
+<p>挂的标签是 3d、3mf、ai-agents、cad、gltf、mcp、rust、step，能看出它大概跟什么沾边。</p>
+<h2>这是个什么项目</h2>
+<blockquote><p>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</p></blockquote>
+<p>主要用 <strong>Rust</strong> 写，GitHub 上攒了 <strong>14882</strong> 颗星（就是收藏数），用的是 GPL-3.0 协议。<br>协议管的是你能不能拿去商用、改了要不要公开，用之前扫一眼。仓库地址：<a href="https://github.com/wrong-nebula/sculta">wrong-nebula/sculta</a>。</p>
+<h2>能做什么</h2>
+<p>作者在说明里列了这些。</p>
+<ul><li><strong>Declarative <code>Sculta-Pipe</code> Language:</strong> Chain primitives and ops cleanly (<code>box | bevel | shell | cut</code>) with semantic selectors (<code>vertical</code>, <code>top_rim</code>, <code>bottom_rim</code>, <code>outer_rim</code>, <code>top</code>, <code>sides</code>)—zero fragile integer vertex indices.</li><li><strong>Fast, Watertight Pure-Rust Kernel:</strong> Double-precision polyhedral mesh kernel (watertight manifold polygons/triangles), BVH-localized booleans with automatic batch chunking &amp; fallback for multi-hole patterns, Link-Condition coplanar mesh simplification, ring-preserving bevels, shell/solidify, crease-aware Catmull-Clark subsurf, <code>pipe</code>, <code>loft</code> (<code>segs</code> 8..128), helical <code>thread</code>, <code>sweep</code>, <code>text3d</code>, and <code>pattern_linear</code>/<code>pattern_radial</code>.</li></ul>
+<h2>新手装起来麻烦吗</h2>
+<p>第一次上手最容易卡在两件事。要不要自己把源码做成能跑的软件，说明里有没有现成命令。这个仓库查到的是这些。</p>
+<ul><li>写了说明文档</li><li>说明写得够长，不是三两句就完事</li><li>写了 Quick Start（快速上手）和怎么装</li><li>有能直接复制的安装命令</li><li>标了 GPL-3.0 协议，用起来有规矩</li><li>14882 颗星，不算冷门</li><li>写明了限制或不适用场景</li><li>有对比或基准测试</li><li>讲了设计取舍或为什么做</li></ul>
+<h2>安装教程</h2>
+<p>下面这些命令是仓库说明里现成的，复制下来就能跑。动手前顺手去仓库页面扫一眼，作者可能改过版本。</p>
+<pre><code>npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg &lt;&lt;&#x27;EOF&#x27;
+flange = box(4, 2, 0.4)
+  | mat(&quot;brushed_steel&quot;, color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)
+  | cut(cyl(0.5, 1))
+  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])
+section(flange, 0.0)
+EOF</code></pre>
+<pre><code>npm install sculta-3d          # JS/TS ESM + WASM library + CLI + MCP server
+npx -y sculta-3d eval --strict --out part.glb script.sculta
+npx -y -p sculta-3d sculta-mcp  # stdio MCP server</code></pre>
+<p>装不上先别急着重试。看看说明是不是改过命令，再看电脑上装没装它要的环境、版本对不对。</p>
+<h2>项目档案</h2>
+<table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>仓库</td><td><a href="https://github.com/wrong-nebula/sculta">wrong-nebula/sculta</a></td></tr><tr><td>收藏数</td><td>14882</td></tr><tr><td>主要用什么写</td><td>Rust</td></tr><tr><td>开源协议</td><td>GPL-3.0</td></tr><tr><td>标签</td><td>3d、3mf、ai-agents、cad、gltf、mcp、rust、step</td></tr><tr><td>创建时间</td><td>2026-12-02</td></tr><tr><td>最近更新</td><td>2026-12-09</td></tr><tr><td>数据记于</td><td>2026-12-09T13:47:30+00:00</td></tr></tbody></table>
+<h2>动手前留意</h2>
+<ul><li>项目还在改，命令隔段时间可能就不一样了。</li><li>GPL-3.0 协议。拿去商用或者改了再发，先看条款让不让。</li></ul>
+<h2>常见问题</h2>
+<p><strong>sculta 解决什么问题？</strong></p>
+<p>sculta 在仓库简介里写的是「A 1.2 MB pure-Rust 3D modeling engine for AI agents, an inde」。说明里写了缘由的，开头那段就是作者原话；没写的，就看这句简介和标签，别自己脑补。</p>
+<p><strong>sculta 怎么安装？</strong></p>
+<p>把说明里 Install 那段的命令复制下来跑一遍就行。装不上先看说明是不是改过，再看电脑上装没装它要的环境。</p>
+<p><strong>sculta 免费吗？</strong></p>
+<p>仓库标的是 GPL-3.0 协议，代码可以免费用。拿去做生意或者改了再发，先看条款让不让。</p>
+<p><strong>sculta 适合新手吗？</strong></p>
+<p>看两件事就够了。说明里有没有现成安装命令，要不要自己把源码做成软件。星星多不多跟这个没关系。</p>
+<p>---</p>
+<p>sculta 还在改，装之前记得翻一眼仓库说明。</p>

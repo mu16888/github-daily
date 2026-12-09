@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,42 +11,42 @@
   },
   "drafts": [
     {
-      "repo": "ahmedkhaleel2004/gitdiagram",
-      "title": "gitdiagram 适用边界：什么时候能用，什么时候别碰",
+      "repo": "wrong-nebula/sculta",
+      "title": "sculta 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "开源项目 gitdiagram，主要解决哪类麻烦",
-        "juejin": "gitdiagram 更新到 2026-12-07，旧的接入结论要重算",
-        "csdn": "gitdiagram 的 TypeScript 实现，决定了哪些场景用不上"
+        "zhihu": "sculta 是什么，能拿来做什么",
+        "juejin": "引入 sculta 之前，先算「MCP server 接口」的维护成本",
+        "csdn": "sculta 避坑：「md / txt / json 格式支持」有前提，别只看功能"
       },
       "keywords": [
-        "AI",
-        "大模型"
+        "MCP",
+        "Rust"
       ],
-      "score": 10,
+      "score": 16,
       "files": [
-        "drafts/2026-12-08/ahmedkhaleel2004__gitdiagram.md",
-        "drafts/2026-12-08/ahmedkhaleel2004__gitdiagram.html",
-        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.zhihu.md",
-        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.juejin.md",
-        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.csdn.md",
-        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.wechat.md",
-        "drafts/2026-12-08/rewrite/ahmedkhaleel2004__gitdiagram.toutiao.md"
+        "drafts/2026-12-09/wrong-nebula__sculta.md",
+        "drafts/2026-12-09/wrong-nebula__sculta.html",
+        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.zhihu.md",
+        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.juejin.md",
+        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.csdn.md",
+        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.wechat.md",
+        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "takeaway_list",
-        "hook_type": "清单 / 实操",
-        "opening_index": 2,
+        "id": "judgement_first",
+        "hook_type": "判断 / 冲突",
+        "opening_index": 0,
         "sections": [
           "judgement",
           "what",
-          "takeaway",
-          "first_step",
           "boundary",
+          "first_step",
+          "takeaway",
           "labels"
         ],
-        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-08"
+        "source_query": "created:>{since} stars:{stars_min}..{stars_max} archived:false fork:false",
+        "date": "2026-12-09"
       },
       "rewrite_guard_ok": true
     }
@@ -55,8 +55,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2113731358715663817",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2113731358715663817 | articles/drafts http=200 | articles/2113731358715663817/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2114114036547822547",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2114114036547822547 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
