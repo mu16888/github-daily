@@ -1,0 +1,57 @@
+<h1>auto-ontology 适用边界：什么时候能用，什么时候别碰</h1>
+<p>auto-ontology 在 GitHub 上给自己的简介是「Auto Ontology is a Python framework for building semantic, g」，19848 Star 的开源项目。要不要装，先看它解决什么问题跟你对不对得上。</p>
+<h2>它解决什么问题</h2>
+<p>仓库说明没专门写「为什么要做这个」，能看的只有作者自己那几句话。</p>
+<p>说明开头是这么写的。</p>
+<blockquote><p>[](https://beaverbench.github.io/#leaderboard)</p></blockquote>
+<blockquote><p>[](https://bird-interact.github.io/)</p></blockquote>
+<blockquote><p>Agents can retrieve documents and query databases, but reliability gates agentic analytics: a revenue metric answered faster is worth nothing if the number is wrong. Agents need context to answer accurately: what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. An ontology holds that context: a shared, governed map from the concepts people ask about to the data behind them.</p></blockquote>
+<blockquote><p>NVIDIA Auto Ontology is an open library that drafts an ontology from existing context (schemas, metadata, query history), reconciles definitions across systems, and serves it to any agent harness through MCP, CLI, and API.</p></blockquote>
+<p>仓库简介就一句。</p>
+<blockquote><p>Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.</p></blockquote>
+<p>挂的标签是 没标，能看出它大概跟什么沾边。</p>
+<h2>这是个什么项目</h2>
+<blockquote><p>Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.</p></blockquote>
+<p>主要用 <strong>Python</strong> 写，GitHub 上攒了 <strong>19848</strong> 颗星（就是收藏数），用的是 Apache-2.0 协议。<br>协议管的是你能不能拿去商用、改了要不要公开，用之前扫一眼。仓库地址：<a href="https://github.com/NVIDIA/auto-ontology">NVIDIA/auto-ontology</a>。</p>
+<h2>能做什么</h2>
+<p>作者在说明里列了这些。</p>
+<p>Auto Ontology works in two stages: it generates an ontology that people<br>certify, and the agent answers questions from it.</p>
+<p>The ontology answers six questions, each with its own element:</p>
+<table><thead><tr><th>Question</th><th>Element</th><th>In Auto Ontology</th></tr></thead><tbody><tr><td>What does it mean?</td><td>Concept</td><td>A term, such as *Customer* or *Invoice Line*, with a description and synonyms</td></tr><tr><td>Where is it?</td><td>Mapping</td><td>Column attributes tie each term to the tables and columns that hold it</td></tr><tr><td>What's connected?</td><td>Relationship</td><td>Joins between tables, including bridge tables: declared keys, plus inferred links confirmed against the data</td></tr><tr><td>How do I calculate it?</td></tr></tbody></table>
+<h2>新手装起来麻烦吗</h2>
+<p>第一次上手最容易卡在两件事。要不要自己把源码做成能跑的软件，说明里有没有现成命令。这个仓库查到的是这些。</p>
+<ul><li>写了说明文档</li><li>说明写得够长，不是三两句就完事</li><li>写了 Quick Start（快速上手）和怎么装</li><li>有能直接复制的安装命令</li><li>标了 Apache-2.0 协议，用起来有规矩</li><li>19848 颗星，不算冷门</li><li>有对比或基准测试</li></ul>
+<h2>安装教程</h2>
+<p>下面这些命令是仓库说明里现成的，复制下来就能跑。动手前顺手去仓库页面扫一眼，作者可能改过版本。</p>
+<pre><code>AUTO_ONTOLOGY_API_URL=http://localhost:3000 \
+  uvx --from &quot;git+https://github.com/NVIDIA/auto-ontology.git#subdirectory=mcp&quot; auto-ontology-mcp</code></pre>
+<pre><code>git clone https://github.com/NVIDIA/auto-ontology.git &amp;&amp; cd auto-ontology
+   cp .env.example .env</code></pre>
+<p>装不上先别急着重试。看看说明是不是改过命令，再看电脑上装没装它要的环境、版本对不对。</p>
+<h2>装完怎么上手</h2>
+<p>仓库说明里 Quick Start（快速上手）那部分写了这些。</p>
+<p>This runs Auto Ontology with Docker Compose against Wide World Importers,<br>Microsoft's sample sales database. You need Docker with Compose v2,<br><a href="https://docs.astral.sh/uv/">uv</a>, and an NVIDIA API key (<code>nvapi-...</code>) from<br><a href="https://build.nvidia.com">build.nvidia.com</a>.</p>
+<p>1. Clone the repository and create <code>.env</code>:</p>
+<p>Then set these values in <code>.env</code>:</p>
+<pre><code class="language-dotenv">   DEFAULT_MODELS_API_KEY=nvapi-...
+   AUTH_SECRET=&lt;a long random string, e.g. from openssl rand -base64 32&gt;
+   APP_URL=http://localhost:3000
+   POSTGRES_PASSWORD=&lt;a new password&gt;
+   CONNECTION_STRINGS=postgresql://postgres:&lt;the same password&gt;@postgres:5432/wideworldimporters
+   AUTO_ONTOLOGY_ADMIN_PASSWORD=&lt;a new password&gt;
+   PGADMIN_PASSWORD=&lt;a new password&gt;</code></pre>
+<h2>项目档案</h2>
+<table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>仓库</td><td><a href="https://github.com/NVIDIA/auto-ontology">NVIDIA/auto-ontology</a></td></tr><tr><td>收藏数</td><td>19848</td></tr><tr><td>主要用什么写</td><td>Python</td></tr><tr><td>开源协议</td><td>Apache-2.0</td></tr><tr><td>标签</td><td>没标</td></tr><tr><td>创建时间</td><td>2026-04-27</td></tr><tr><td>最近更新</td><td>2026-12-10</td></tr><tr><td>数据记于</td><td>2026-12-10T16:02:21+00:00</td></tr></tbody></table>
+<h2>动手前留意</h2>
+<ul><li>项目还在改，命令隔段时间可能就不一样了。</li><li>Apache-2.0 协议。拿去商用或者改了再发，先看条款让不让。</li></ul>
+<h2>常见问题</h2>
+<p><strong>auto-ontology 解决什么问题？</strong></p>
+<p>auto-ontology 在仓库简介里写的是「Auto Ontology is a Python framework for building semantic, g」。说明里写了缘由的，开头那段就是作者原话；没写的，就看这句简介和标签，别自己脑补。</p>
+<p><strong>auto-ontology 怎么安装？</strong></p>
+<p>把说明里 Install 那段的命令复制下来跑一遍就行。装不上先看说明是不是改过，再看电脑上装没装它要的环境。</p>
+<p><strong>auto-ontology 免费吗？</strong></p>
+<p>仓库标的是 Apache-2.0 协议，代码可以免费用。拿去做生意或者改了再发，先看条款让不让。</p>
+<p><strong>auto-ontology 适合新手吗？</strong></p>
+<p>看两件事就够了。说明里有没有现成安装命令，要不要自己把源码做成软件。星星多不多跟这个没关系。</p>
+<p>---</p>
+<p>auto-ontology 还在改，装之前记得翻一眼仓库说明。</p>

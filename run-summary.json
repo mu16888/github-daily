@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,42 +11,39 @@
   },
   "drafts": [
     {
-      "repo": "wrong-nebula/sculta",
-      "title": "sculta 适用边界：什么时候能用，什么时候别碰",
+      "repo": "NVIDIA/auto-ontology",
+      "title": "auto-ontology 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "sculta 是什么，能拿来做什么",
-        "juejin": "引入 sculta 之前，先算「MCP server 接口」的维护成本",
-        "csdn": "sculta 避坑：「md / txt / json 格式支持」有前提，别只看功能"
+        "zhihu": "热门开源项目 auto-ontology，做什么用",
+        "juejin": "什么时候不该上 auto-ontology：「不用 tool 的实现」的前提先过一遍",
+        "csdn": "auto-ontology 的「MCP server 接口」：前提、代价与回滚"
       },
-      "keywords": [
-        "MCP",
-        "Rust"
-      ],
-      "score": 16,
+      "keywords": [],
+      "score": 11,
       "files": [
-        "drafts/2026-12-09/wrong-nebula__sculta.md",
-        "drafts/2026-12-09/wrong-nebula__sculta.html",
-        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.zhihu.md",
-        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.juejin.md",
-        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.csdn.md",
-        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.wechat.md",
-        "drafts/2026-12-09/rewrite/wrong-nebula__sculta.toutiao.md"
+        "drafts/2026-12-10/NVIDIA__auto-ontology.md",
+        "drafts/2026-12-10/NVIDIA__auto-ontology.html",
+        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.zhihu.md",
+        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.juejin.md",
+        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.csdn.md",
+        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.wechat.md",
+        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "judgement_first",
-        "hook_type": "判断 / 冲突",
-        "opening_index": 0,
+        "id": "before_after",
+        "hook_type": "前后对比",
+        "opening_index": 1,
         "sections": [
           "judgement",
           "what",
+          "takeaway",
           "boundary",
           "first_step",
-          "takeaway",
           "labels"
         ],
-        "source_query": "created:>{since} stars:{stars_min}..{stars_max} archived:false fork:false",
-        "date": "2026-12-09"
+        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-10"
       },
       "rewrite_guard_ok": true
     }
@@ -55,8 +52,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2114114036547822547",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2114114036547822547 | articles/drafts http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2114510357066797064",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2114510357066797064 | articles/drafts http=200 | articles/2114510357066797064/topics http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],

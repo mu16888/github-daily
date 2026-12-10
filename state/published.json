@@ -313,13 +313,22 @@
           "status": "published"
         }
       }
+    },
+    "NVIDIA/auto-ontology": {
+      "first_date": "2026-12-10",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2114510357066797064",
+          "at": "2026-12-10T16:02:54+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-09",
+    "last_dispatched": "2026-12-10",
     "last_mode": "live",
     "history": [
-      "2026-11-25",
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
@@ -332,7 +341,8 @@
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ]
   }
 }
