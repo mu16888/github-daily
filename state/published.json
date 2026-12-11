@@ -323,13 +323,22 @@
           "status": "published"
         }
       }
+    },
+    "erkamyaman/rust-anything": {
+      "first_date": "2026-12-11",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2114890661841391798",
+          "at": "2026-12-11T17:14:10+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-10",
+    "last_dispatched": "2026-12-11",
     "last_mode": "live",
     "history": [
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
@@ -342,7 +351,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   }
 }

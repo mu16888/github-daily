@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,39 +11,44 @@
   },
   "drafts": [
     {
-      "repo": "NVIDIA/auto-ontology",
-      "title": "auto-ontology 适用边界：什么时候能用，什么时候别碰",
+      "repo": "erkamyaman/rust-anything",
+      "title": "rust-anything 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "热门开源项目 auto-ontology，做什么用",
-        "juejin": "什么时候不该上 auto-ontology：「不用 tool 的实现」的前提先过一遍",
-        "csdn": "auto-ontology 的「MCP server 接口」：前提、代价与回滚"
+        "zhihu": "开源项目 rust-anything，主要解决哪类麻烦",
+        "juejin": "rust-anything 的 MIT 与依赖，决定它能不能进生产",
+        "csdn": "rust-anything 什么时候不该用：先看「json / md / txt 格式支持」的前提"
       },
-      "keywords": [],
-      "score": 11,
+      "keywords": [
+        "命令行工具",
+        "JavaScript",
+        "MCP",
+        "Python"
+      ],
+      "score": 10,
       "files": [
-        "drafts/2026-12-10/NVIDIA__auto-ontology.md",
-        "drafts/2026-12-10/NVIDIA__auto-ontology.html",
-        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.zhihu.md",
-        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.juejin.md",
-        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.csdn.md",
-        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.wechat.md",
-        "drafts/2026-12-10/rewrite/NVIDIA__auto-ontology.toutiao.md"
+        "drafts/2026-12-11/erkamyaman__rust-anything.md",
+        "drafts/2026-12-11/erkamyaman__rust-anything.html",
+        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.zhihu.md",
+        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.juejin.md",
+        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.csdn.md",
+        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.wechat.md",
+        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-10"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-11"
       },
       "rewrite_guard_ok": true
     }
@@ -52,8 +57,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2114510357066797064",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2114510357066797064 | articles/drafts http=200 | articles/2114510357066797064/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2114890661841391798",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2114890661841391798 | articles/drafts http=200 | articles/2114890661841391798/topics http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],

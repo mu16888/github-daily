@@ -1,0 +1,48 @@
+<h1>rust-anything 适用边界：什么时候能用，什么时候别碰</h1>
+<p>rust-anything 在 GitHub 上给自己的简介是「Rewrite your app in Rust, piece by piece, checked against th」，16103 Star 的开源项目。仓库标签里有 命令行工具、JavaScript、MCP、Python。要不要装，先看它解决什么问题跟你对不对得上。</p>
+<h2>它解决什么问题</h2>
+<p>作者在仓库说明里写了做这个东西的缘由。</p>
+<p>Coding agents made rewriting cheap. The hard part is the question after: is the Rust version the same? Same output, same errors, same edge cases.</p>
+<ul><li><strong>Done means same behavior, not "it compiles".</strong> <code>gate</code> passes only when every recorded case matches, and <code>cargo fmt</code>, <code>clippy</code>, <code>cargo test</code>, an <code>unsafe</code> check and a stub check pass.</li><li><strong>One function at a time.</strong> Callers keep the same API, the rest of the app stays where it is, and <code>disable</code> switches back.</li><li><strong>Whole apps too.</strong> A Rust front door sits in front of a CLI or server and sends each request to Rust or to the original, so the app works at every step.</li><li><strong>Runs on your machine.</strong> No telemetry and no account. The plan (<code>analyze</code>) needs no model and costs no tokens.</li><li><strong>Checked on real code.</strong> Prettier: 17,224 of 17,224 recorded runs byte-identical. ESLint: 10,585 of 10,585. ffmpeg's libavutil: 226,447 of 226,447 recorded calls. See [Results](#results).</li></ul>
+<h2>这是个什么项目</h2>
+<blockquote><p>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</p></blockquote>
+<p>主要用 <strong>Rust</strong> 写，GitHub 上攒了 <strong>16103</strong> 颗星（就是收藏数），用的是 MIT 协议。<br>协议管的是你能不能拿去商用、改了要不要公开，用之前扫一眼。仓库地址：<a href="https://github.com/erkamyaman/rust-anything">erkamyaman/rust-anything</a>。</p>
+<h2>能做什么</h2>
+<p>作者在说明里列了这些。</p>
+<p><strong>What counts as done.</strong> Behavior, not your tests. <code>record</code> runs the original on generated and given inputs and saves what each call returns, throws and prints. A port is done when <code>gate</code> passes: every recorded case matches (including error types), and fmt, clippy, <code>cargo test</code>, the <code>unsafe</code> check, the stub check and the check for recorded answers pasted into the port all pass. Error messages are ignored by default. <code>record --messages</code> compares them in every later <code>diff</code> and <code>gate</code>. Go and Swift compare messages with or without <code>--messages</code>, except for Swift traps. Your own tests run too.</p>
+<p><strong>Not a proof.</strong> Rust Anything checks that a port matches the original program on the cases it ran. <a href="https://github.com/google/anneal">Anneal</a> proves Rust code against a spec, such as <code>unsafe</code> code being free of undefined behavior. A port that keeps <code>unsafe</code> can have both: when Anneal is installed, <code>gate</code> runs it and prints an <code>anneal</code> line.</p>
+<h2>新手装起来麻烦吗</h2>
+<p>第一次上手最容易卡在两件事。要不要自己把源码做成能跑的软件，说明里有没有现成命令。这个仓库查到的是这些。</p>
+<ul><li>写了说明文档</li><li>说明写得够长，不是三两句就完事</li><li>写了 Quick Start（快速上手）和怎么装</li><li>有能直接复制的安装命令</li><li>标了 MIT 协议，用起来有规矩</li><li>16103 颗星，不算冷门</li><li>讲了设计取舍或为什么做</li></ul>
+<h2>安装教程</h2>
+<p>下面这些命令是仓库说明里现成的，复制下来就能跑。动手前顺手去仓库页面扫一眼，作者可能改过版本。</p>
+<pre><code>cargo install rust-anything   # or: npm install -g rust-anything
+rust-anything setup           # adds it to Claude Code, Codex, Cursor, Gemini CLI and OpenCode
+rust-anything doctor          # checks the runtimes your original needs, with the fix for each</code></pre>
+<pre><code>brew install erkamyaman/tap/rust-anything                              # macOS, Linux
+scoop bucket add erkamyaman https://github.com/erkamyaman/scoop-bucket  # Windows
+scoop install erkamyaman/rust-anything
+sudo apt install ./rust-anything_*_amd64.deb                           # Debian, Ubuntu
+nix run github:erkamyaman/rust-anything                                # Nix</code></pre>
+<p>装不上先别急着重试。看看说明是不是改过命令，再看电脑上装没装它要的环境、版本对不对。</p>
+<h2>装完怎么上手</h2>
+<p>仓库说明里 Quick Start（快速上手）那部分写了这些。</p>
+<p>Paste this into your coding agent:</p>
+<pre><code class="language-text">Install Rust Anything with npm i -g rust-anything, then run rust-anything setup. Run rust-anything go -- &lt;slow command of this app&gt; and finish the port until rust-anything gate passes.</code></pre>
+<p>Or install it yourself:</p>
+<p>Or with a package manager (the <code>.deb</code> is attached to each <a href="https://github.com/erkamyaman/rust-anything/releases/latest">release</a>; more in [install](docs/install.md#package-managers)):</p>
+<h2>项目档案</h2>
+<table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>仓库</td><td><a href="https://github.com/erkamyaman/rust-anything">erkamyaman/rust-anything</a></td></tr><tr><td>收藏数</td><td>16103</td></tr><tr><td>主要用什么写</td><td>Rust</td></tr><tr><td>开源协议</td><td>MIT</td></tr><tr><td>标签</td><td>agent-skills、claude-code、cli、code-migration、codex、ffi、golang、java</td></tr><tr><td>创建时间</td><td>2026-11-16</td></tr><tr><td>最近更新</td><td>2026-12-11</td></tr><tr><td>数据记于</td><td>2026-12-11T17:13:33+00:00</td></tr></tbody></table>
+<h2>动手前留意</h2>
+<ul><li>项目还在改，命令隔段时间可能就不一样了。</li><li>MIT 协议。拿去商用或者改了再发，先看条款让不让。</li></ul>
+<h2>常见问题</h2>
+<p><strong>rust-anything 解决什么问题？</strong></p>
+<p>rust-anything 在仓库简介里写的是「Rewrite your app in Rust, piece by piece, checked against th」。说明里写了缘由的，开头那段就是作者原话；没写的，就看这句简介和标签，别自己脑补。</p>
+<p><strong>rust-anything 怎么安装？</strong></p>
+<p>把说明里 Install 那段的命令复制下来跑一遍就行。装不上先看说明是不是改过，再看电脑上装没装它要的环境。</p>
+<p><strong>rust-anything 免费吗？</strong></p>
+<p>仓库标的是 MIT 协议，代码可以免费用。拿去做生意或者改了再发，先看条款让不让。</p>
+<p><strong>rust-anything 适合新手吗？</strong></p>
+<p>看两件事就够了。说明里有没有现成安装命令，要不要自己把源码做成软件。星星多不多跟这个没关系。</p>
+<p>---</p>
+<p>rust-anything 还在改，装之前记得翻一眼仓库说明。</p>
