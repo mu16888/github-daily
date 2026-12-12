@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,44 +11,39 @@
   },
   "drafts": [
     {
-      "repo": "erkamyaman/rust-anything",
-      "title": "rust-anything 适用边界：什么时候能用，什么时候别碰",
+      "repo": "larpcity/larp",
+      "title": "larp 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "开源项目 rust-anything，主要解决哪类麻烦",
-        "juejin": "rust-anything 的 MIT 与依赖，决定它能不能进生产",
-        "csdn": "rust-anything 什么时候不该用：先看「json / md / txt 格式支持」的前提"
+        "zhihu": "热门开源项目 larp，做什么用",
+        "juejin": "「md / toml / txt 格式支持」适合什么规模，larp 说明里有边界吗",
+        "csdn": "larp 的 HLSL 实现，决定了哪些场景用不上"
       },
-      "keywords": [
-        "命令行工具",
-        "JavaScript",
-        "MCP",
-        "Python"
-      ],
-      "score": 10,
+      "keywords": [],
+      "score": 14,
       "files": [
-        "drafts/2026-12-11/erkamyaman__rust-anything.md",
-        "drafts/2026-12-11/erkamyaman__rust-anything.html",
-        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.zhihu.md",
-        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.juejin.md",
-        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.csdn.md",
-        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.wechat.md",
-        "drafts/2026-12-11/rewrite/erkamyaman__rust-anything.toutiao.md"
+        "drafts/2026-12-12/larpcity__larp.md",
+        "drafts/2026-12-12/larpcity__larp.html",
+        "drafts/2026-12-12/rewrite/larpcity__larp.zhihu.md",
+        "drafts/2026-12-12/rewrite/larpcity__larp.juejin.md",
+        "drafts/2026-12-12/rewrite/larpcity__larp.csdn.md",
+        "drafts/2026-12-12/rewrite/larpcity__larp.wechat.md",
+        "drafts/2026-12-12/rewrite/larpcity__larp.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "takeaway_list",
-        "hook_type": "清单 / 实操",
-        "opening_index": 2,
+        "id": "judgement_first",
+        "hook_type": "判断 / 冲突",
+        "opening_index": 0,
         "sections": [
           "judgement",
           "what",
-          "takeaway",
-          "first_step",
           "boundary",
+          "first_step",
+          "takeaway",
           "labels"
         ],
-        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-11"
+        "source_query": "created:>{since} stars:{stars_min}..{stars_max} archived:false fork:false",
+        "date": "2026-12-12"
       },
       "rewrite_guard_ok": true
     }
@@ -57,8 +52,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2114890661841391798",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2114890661841391798 | articles/drafts http=200 | articles/2114890661841391798/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2115236747793716368",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2115236747793716368 | articles/drafts http=200 | articles/2115236747793716368/topics http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
