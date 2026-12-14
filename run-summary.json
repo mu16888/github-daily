@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,41 +11,39 @@
   },
   "drafts": [
     {
-      "repo": "infinitered/ignite",
-      "title": "ignite 适用边界：什么时候能用，什么时候别碰",
+      "repo": "microsoft/SkillOpt",
+      "title": "SkillOpt 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "ignite：一个能直接用的开源工具",
-        "juejin": "引入 ignite 之前，先算「不用 time 的实现」的维护成本",
-        "csdn": "ignite 能不能进生产：先看「不用 time 的实现」的边界"
+        "zhihu": "开源工具 SkillOpt，适合哪些场景",
+        "juejin": "什么时候不该上 SkillOpt：「离线可用」的前提先过一遍",
+        "csdn": "SkillOpt 的 Python 实现，决定了哪些场景用不上"
       },
-      "keywords": [
-        "命令行工具"
-      ],
+      "keywords": [],
       "score": 9,
       "files": [
-        "drafts/2026-12-13/infinitered__ignite.md",
-        "drafts/2026-12-13/infinitered__ignite.html",
-        "drafts/2026-12-13/rewrite/infinitered__ignite.zhihu.md",
-        "drafts/2026-12-13/rewrite/infinitered__ignite.juejin.md",
-        "drafts/2026-12-13/rewrite/infinitered__ignite.csdn.md",
-        "drafts/2026-12-13/rewrite/infinitered__ignite.wechat.md",
-        "drafts/2026-12-13/rewrite/infinitered__ignite.toutiao.md"
+        "drafts/2026-12-14/microsoft__SkillOpt.md",
+        "drafts/2026-12-14/microsoft__SkillOpt.html",
+        "drafts/2026-12-14/rewrite/microsoft__SkillOpt.zhihu.md",
+        "drafts/2026-12-14/rewrite/microsoft__SkillOpt.juejin.md",
+        "drafts/2026-12-14/rewrite/microsoft__SkillOpt.csdn.md",
+        "drafts/2026-12-14/rewrite/microsoft__SkillOpt.wechat.md",
+        "drafts/2026-12-14/rewrite/microsoft__SkillOpt.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-13"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-14"
       },
       "rewrite_guard_ok": true
     }
@@ -54,8 +52,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2115583084187883473",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2115583084187883473 | articles/drafts http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2115966071907865377",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2115966071907865377 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
