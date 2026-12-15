@@ -363,13 +363,22 @@
           "status": "published"
         }
       }
+    },
+    "Koimsurai/Arke": {
+      "first_date": "2026-12-15",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2116396257883207478",
+          "at": "2026-12-15T20:56:50+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-14",
+    "last_dispatched": "2026-12-15",
     "last_mode": "live",
     "history": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-04",
@@ -382,7 +391,8 @@
       "2026-12-11",
       "2026-12-12",
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ]
   }
 }
