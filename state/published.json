@@ -373,13 +373,22 @@
           "status": "published"
         }
       }
+    },
+    "opensandbox-group/OpenSandbox": {
+      "first_date": "2026-12-16",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2116637734714594212",
+          "at": "2026-12-16T12:56:24+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-15",
+    "last_dispatched": "2026-12-16",
     "last_mode": "live",
     "history": [
-      "2026-12-01",
       "2026-12-02",
       "2026-12-04",
       "2026-12-05",
@@ -392,7 +401,8 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ]
   }
 }

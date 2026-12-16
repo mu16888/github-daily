@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,41 +11,41 @@
   },
   "drafts": [
     {
-      "repo": "Koimsurai/Arke",
-      "title": "Arke 适用边界：什么时候能用，什么时候别碰",
+      "repo": "opensandbox-group/OpenSandbox",
+      "title": "OpenSandbox 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "热门开源项目 Arke，做什么用",
-        "juejin": "Arke 的 AGPL-3.0 与依赖，决定它能不能进生产",
-        "csdn": "Arke 从 2026-11-08 到 2026-12-15：「离线可用」的结论还成立吗"
+        "zhihu": "开源工具 OpenSandbox，适合哪些场景",
+        "juejin": "引入 OpenSandbox 之前，先算「MCP server 接口」的维护成本",
+        "csdn": "OpenSandbox 的 Go 实现，决定了哪些场景用不上"
       },
       "keywords": [
-        "Rust"
+        "AI"
       ],
-      "score": 12,
+      "score": 11,
       "files": [
-        "drafts/2026-12-15/Koimsurai__Arke.md",
-        "drafts/2026-12-15/Koimsurai__Arke.html",
-        "drafts/2026-12-15/rewrite/Koimsurai__Arke.zhihu.md",
-        "drafts/2026-12-15/rewrite/Koimsurai__Arke.juejin.md",
-        "drafts/2026-12-15/rewrite/Koimsurai__Arke.csdn.md",
-        "drafts/2026-12-15/rewrite/Koimsurai__Arke.wechat.md",
-        "drafts/2026-12-15/rewrite/Koimsurai__Arke.toutiao.md"
+        "drafts/2026-12-16/opensandbox-group__OpenSandbox.md",
+        "drafts/2026-12-16/opensandbox-group__OpenSandbox.html",
+        "drafts/2026-12-16/rewrite/opensandbox-group__OpenSandbox.zhihu.md",
+        "drafts/2026-12-16/rewrite/opensandbox-group__OpenSandbox.juejin.md",
+        "drafts/2026-12-16/rewrite/opensandbox-group__OpenSandbox.csdn.md",
+        "drafts/2026-12-16/rewrite/opensandbox-group__OpenSandbox.wechat.md",
+        "drafts/2026-12-16/rewrite/opensandbox-group__OpenSandbox.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "judgement_first",
-        "hook_type": "判断 / 冲突",
-        "opening_index": 0,
+        "id": "before_after",
+        "hook_type": "前后对比",
+        "opening_index": 1,
         "sections": [
           "judgement",
           "what",
+          "takeaway",
           "boundary",
           "first_step",
-          "takeaway",
           "labels"
         ],
-        "source_query": "created:>{since} stars:{stars_min}..{stars_max} archived:false fork:false",
-        "date": "2026-12-15"
+        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-16"
       },
       "rewrite_guard_ok": true
     }
@@ -54,8 +54,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2116396257883207478",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2116396257883207478 | articles/drafts http=200 | articles/2116396257883207478/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2116637734714594212",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2116637734714594212 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
