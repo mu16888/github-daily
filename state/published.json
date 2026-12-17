@@ -383,13 +383,22 @@
           "status": "published"
         }
       }
+    },
+    "BitterSecurity/Decepticon": {
+      "first_date": "2026-12-17",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2116923149287691918",
+          "at": "2026-12-17T07:50:33+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-16",
+    "last_dispatched": "2026-12-17",
     "last_mode": "live",
     "history": [
-      "2026-12-02",
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
@@ -402,7 +411,8 @@
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ]
   }
 }
