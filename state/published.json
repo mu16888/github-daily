@@ -393,13 +393,22 @@
           "status": "published"
         }
       }
+    },
+    "gelenmedya/rustyfiles": {
+      "first_date": "2026-12-18",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2117279218090496128",
+          "at": "2026-12-18T07:25:25+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-17",
+    "last_dispatched": "2026-12-18",
     "last_mode": "live",
     "history": [
-      "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
@@ -412,7 +421,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ]
   }
 }
