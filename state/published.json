@@ -403,13 +403,22 @@
           "status": "published"
         }
       }
+    },
+    "tiann/iDroid": {
+      "first_date": "2026-12-19",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2117636717566023230",
+          "at": "2026-12-19T07:05:59+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-18",
+    "last_dispatched": "2026-12-19",
     "last_mode": "live",
     "history": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
@@ -422,7 +431,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ]
   }
 }

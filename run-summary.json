@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,41 +11,39 @@
   },
   "drafts": [
     {
-      "repo": "gelenmedya/rustyfiles",
-      "title": "rustyfiles 适用边界：什么时候能用，什么时候别碰",
+      "repo": "tiann/iDroid",
+      "title": "iDroid 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "开源项目 rustyfiles，主要解决哪类麻烦",
-        "juejin": "「不用 account 与 ads」不是免费午餐：rustyfiles 的依赖项先看",
-        "csdn": "rustyfiles 适用边界：什么场景能用，什么场景别碰"
+        "zhihu": "iDroid 是什么，能拿来做什么",
+        "juejin": "「干净室实现」落地要过的几关，iDroid 说明里能对上几条",
+        "csdn": "iDroid 能不能进生产：先看「不用 flashing. 的实现」的边界"
       },
-      "keywords": [
-        "Rust"
-      ],
-      "score": 12,
+      "keywords": [],
+      "score": 10,
       "files": [
-        "drafts/2026-12-18/gelenmedya__rustyfiles.md",
-        "drafts/2026-12-18/gelenmedya__rustyfiles.html",
-        "drafts/2026-12-18/rewrite/gelenmedya__rustyfiles.zhihu.md",
-        "drafts/2026-12-18/rewrite/gelenmedya__rustyfiles.juejin.md",
-        "drafts/2026-12-18/rewrite/gelenmedya__rustyfiles.csdn.md",
-        "drafts/2026-12-18/rewrite/gelenmedya__rustyfiles.wechat.md",
-        "drafts/2026-12-18/rewrite/gelenmedya__rustyfiles.toutiao.md"
+        "drafts/2026-12-19/tiann__iDroid.md",
+        "drafts/2026-12-19/tiann__iDroid.html",
+        "drafts/2026-12-19/rewrite/tiann__iDroid.zhihu.md",
+        "drafts/2026-12-19/rewrite/tiann__iDroid.juejin.md",
+        "drafts/2026-12-19/rewrite/tiann__iDroid.csdn.md",
+        "drafts/2026-12-19/rewrite/tiann__iDroid.wechat.md",
+        "drafts/2026-12-19/rewrite/tiann__iDroid.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "judgement_first",
-        "hook_type": "判断 / 冲突",
-        "opening_index": 0,
+        "id": "before_after",
+        "hook_type": "前后对比",
+        "opening_index": 1,
         "sections": [
           "judgement",
           "what",
+          "takeaway",
           "boundary",
           "first_step",
-          "takeaway",
           "labels"
         ],
-        "source_query": "created:>{since} stars:{stars_min}..{stars_max} archived:false fork:false",
-        "date": "2026-12-18"
+        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-19"
       },
       "rewrite_guard_ok": true
     }
@@ -54,8 +52,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2117279218090496128",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2117279218090496128 | articles/drafts http=200 | articles/2117279218090496128/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2117636717566023230",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2117636717566023230 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
