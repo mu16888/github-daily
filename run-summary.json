@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,39 +11,42 @@
   },
   "drafts": [
     {
-      "repo": "tiann/iDroid",
-      "title": "iDroid 适用边界：什么时候能用，什么时候别碰",
+      "repo": "stas00/ml-engineering",
+      "title": "ml-engineering 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "iDroid 是什么，能拿来做什么",
-        "juejin": "「干净室实现」落地要过的几关，iDroid 说明里能对上几条",
-        "csdn": "iDroid 能不能进生产：先看「不用 flashing. 的实现」的边界"
+        "zhihu": "这个开源项目叫 ml-engineering，先看用途",
+        "juejin": "ml-engineering 更新到 2026-12-19，旧的接入结论要重算",
+        "csdn": "ml-engineering 的 Python 实现，决定了哪些场景用不上"
       },
-      "keywords": [],
-      "score": 10,
+      "keywords": [
+        "AI",
+        "大模型"
+      ],
+      "score": 9,
       "files": [
-        "drafts/2026-12-19/tiann__iDroid.md",
-        "drafts/2026-12-19/tiann__iDroid.html",
-        "drafts/2026-12-19/rewrite/tiann__iDroid.zhihu.md",
-        "drafts/2026-12-19/rewrite/tiann__iDroid.juejin.md",
-        "drafts/2026-12-19/rewrite/tiann__iDroid.csdn.md",
-        "drafts/2026-12-19/rewrite/tiann__iDroid.wechat.md",
-        "drafts/2026-12-19/rewrite/tiann__iDroid.toutiao.md"
+        "drafts/2026-12-20/stas00__ml-engineering.md",
+        "drafts/2026-12-20/stas00__ml-engineering.html",
+        "drafts/2026-12-20/rewrite/stas00__ml-engineering.zhihu.md",
+        "drafts/2026-12-20/rewrite/stas00__ml-engineering.juejin.md",
+        "drafts/2026-12-20/rewrite/stas00__ml-engineering.csdn.md",
+        "drafts/2026-12-20/rewrite/stas00__ml-engineering.wechat.md",
+        "drafts/2026-12-20/rewrite/stas00__ml-engineering.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-19"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-20"
       },
       "rewrite_guard_ok": true
     }
@@ -52,8 +55,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2117636717566023230",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2117636717566023230 | articles/drafts http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2118000766640197680",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2118000766640197680 | articles/drafts http=200 | articles/2118000766640197680/topics http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
