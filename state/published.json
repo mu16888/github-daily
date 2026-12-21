@@ -423,13 +423,22 @@
           "status": "published"
         }
       }
+    },
+    "Huanshere/VideoLingo": {
+      "first_date": "2026-12-21",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2118374871147336209",
+          "at": "2026-12-21T07:59:09+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-20",
+    "last_dispatched": "2026-12-21",
     "last_mode": "live",
     "history": [
-      "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
@@ -442,7 +451,8 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-19",
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   }
 }
