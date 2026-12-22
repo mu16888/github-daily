@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,39 +11,41 @@
   },
   "drafts": [
     {
-      "repo": "Huanshere/VideoLingo",
-      "title": "VideoLingo 适用边界：什么时候能用，什么时候别碰",
+      "repo": "microsoft/FreeHand",
+      "title": "FreeHand 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "被收藏 19734 次的开源项目，能做什么",
-        "juejin": "把 VideoLingo 换掉的成本，比装它的成本高多少",
-        "csdn": "VideoLingo 适用边界：什么场景能用，什么场景别碰"
+        "zhihu": "开源工具 FreeHand，适合哪些场景",
+        "juejin": "什么时候不该上 FreeHand：「三端一套代码」的前提先过一遍",
+        "csdn": "FreeHand 的「三端一套代码」：前提、代价与回滚"
       },
-      "keywords": [],
-      "score": 14,
+      "keywords": [
+        "命令行工具"
+      ],
+      "score": 13,
       "files": [
-        "drafts/2026-12-21/Huanshere__VideoLingo.md",
-        "drafts/2026-12-21/Huanshere__VideoLingo.html",
-        "drafts/2026-12-21/rewrite/Huanshere__VideoLingo.zhihu.md",
-        "drafts/2026-12-21/rewrite/Huanshere__VideoLingo.juejin.md",
-        "drafts/2026-12-21/rewrite/Huanshere__VideoLingo.csdn.md",
-        "drafts/2026-12-21/rewrite/Huanshere__VideoLingo.wechat.md",
-        "drafts/2026-12-21/rewrite/Huanshere__VideoLingo.toutiao.md"
+        "drafts/2026-12-22/microsoft__FreeHand.md",
+        "drafts/2026-12-22/microsoft__FreeHand.html",
+        "drafts/2026-12-22/rewrite/microsoft__FreeHand.zhihu.md",
+        "drafts/2026-12-22/rewrite/microsoft__FreeHand.juejin.md",
+        "drafts/2026-12-22/rewrite/microsoft__FreeHand.csdn.md",
+        "drafts/2026-12-22/rewrite/microsoft__FreeHand.wechat.md",
+        "drafts/2026-12-22/rewrite/microsoft__FreeHand.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "judgement_first",
-        "hook_type": "判断 / 冲突",
-        "opening_index": 0,
+        "id": "before_after",
+        "hook_type": "前后对比",
+        "opening_index": 1,
         "sections": [
           "judgement",
           "what",
+          "takeaway",
           "boundary",
           "first_step",
-          "takeaway",
           "labels"
         ],
-        "source_query": "created:>{since} stars:{stars_min}..{stars_max} archived:false fork:false",
-        "date": "2026-12-21"
+        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-22"
       },
       "rewrite_guard_ok": true
     }
@@ -52,8 +54,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2118374871147336209",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2118374871147336209 | articles/drafts http=200 | articles/2118374871147336209/topics http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2118738624313287939",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2118738624313287939 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
