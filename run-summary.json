@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,41 +11,42 @@
   },
   "drafts": [
     {
-      "repo": "microsoft/FreeHand",
-      "title": "FreeHand 适用边界：什么时候能用，什么时候别碰",
+      "repo": "Canner/WrenAI",
+      "title": "WrenAI 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "开源工具 FreeHand，适合哪些场景",
-        "juejin": "什么时候不该上 FreeHand：「三端一套代码」的前提先过一遍",
-        "csdn": "FreeHand 的「三端一套代码」：前提、代价与回滚"
+        "zhihu": "WrenAI 是什么，能拿来做什么",
+        "juejin": "WrenAI 更新到 2026-12-23，旧的接入结论要重算",
+        "csdn": "WrenAI 什么时候不该用：先看「不用 database 的实现」的前提"
       },
       "keywords": [
-        "命令行工具"
+        "大模型",
+        "MCP"
       ],
-      "score": 13,
+      "score": 12,
       "files": [
-        "drafts/2026-12-22/microsoft__FreeHand.md",
-        "drafts/2026-12-22/microsoft__FreeHand.html",
-        "drafts/2026-12-22/rewrite/microsoft__FreeHand.zhihu.md",
-        "drafts/2026-12-22/rewrite/microsoft__FreeHand.juejin.md",
-        "drafts/2026-12-22/rewrite/microsoft__FreeHand.csdn.md",
-        "drafts/2026-12-22/rewrite/microsoft__FreeHand.wechat.md",
-        "drafts/2026-12-22/rewrite/microsoft__FreeHand.toutiao.md"
+        "drafts/2026-12-23/Canner__WrenAI.md",
+        "drafts/2026-12-23/Canner__WrenAI.html",
+        "drafts/2026-12-23/rewrite/Canner__WrenAI.zhihu.md",
+        "drafts/2026-12-23/rewrite/Canner__WrenAI.juejin.md",
+        "drafts/2026-12-23/rewrite/Canner__WrenAI.csdn.md",
+        "drafts/2026-12-23/rewrite/Canner__WrenAI.wechat.md",
+        "drafts/2026-12-23/rewrite/Canner__WrenAI.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-22"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-23"
       },
       "rewrite_guard_ok": true
     }
@@ -54,8 +55,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2118738624313287939",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2118738624313287939 | articles/drafts http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2119099321178244072",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2119099321178244072 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
