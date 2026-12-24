@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,42 +11,39 @@
   },
   "drafts": [
     {
-      "repo": "Canner/WrenAI",
-      "title": "WrenAI 适用边界：什么时候能用，什么时候别碰",
+      "repo": "HuhDept/WinRust",
+      "title": "WinRust 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "WrenAI 是什么，能拿来做什么",
-        "juejin": "WrenAI 更新到 2026-12-23，旧的接入结论要重算",
-        "csdn": "WrenAI 什么时候不该用：先看「不用 database 的实现」的前提"
+        "zhihu": "WinRust 的功能清单，整理好了",
+        "juejin": "WinRust 更新到 2026-12-24，旧的接入结论要重算",
+        "csdn": "WinRust 的 Rust 实现，决定了哪些场景用不上"
       },
-      "keywords": [
-        "大模型",
-        "MCP"
-      ],
-      "score": 12,
+      "keywords": [],
+      "score": 13,
       "files": [
-        "drafts/2026-12-23/Canner__WrenAI.md",
-        "drafts/2026-12-23/Canner__WrenAI.html",
-        "drafts/2026-12-23/rewrite/Canner__WrenAI.zhihu.md",
-        "drafts/2026-12-23/rewrite/Canner__WrenAI.juejin.md",
-        "drafts/2026-12-23/rewrite/Canner__WrenAI.csdn.md",
-        "drafts/2026-12-23/rewrite/Canner__WrenAI.wechat.md",
-        "drafts/2026-12-23/rewrite/Canner__WrenAI.toutiao.md"
+        "drafts/2026-12-24/HuhDept__WinRust.md",
+        "drafts/2026-12-24/HuhDept__WinRust.html",
+        "drafts/2026-12-24/rewrite/HuhDept__WinRust.zhihu.md",
+        "drafts/2026-12-24/rewrite/HuhDept__WinRust.juejin.md",
+        "drafts/2026-12-24/rewrite/HuhDept__WinRust.csdn.md",
+        "drafts/2026-12-24/rewrite/HuhDept__WinRust.wechat.md",
+        "drafts/2026-12-24/rewrite/HuhDept__WinRust.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "takeaway_list",
-        "hook_type": "清单 / 实操",
-        "opening_index": 2,
+        "id": "judgement_first",
+        "hook_type": "判断 / 冲突",
+        "opening_index": 0,
         "sections": [
           "judgement",
           "what",
-          "takeaway",
-          "first_step",
           "boundary",
+          "first_step",
+          "takeaway",
           "labels"
         ],
-        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-23"
+        "source_query": "created:>{since} stars:{stars_min}..{stars_max} archived:false fork:false",
+        "date": "2026-12-24"
       },
       "rewrite_guard_ok": true
     }
@@ -55,8 +52,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2119099321178244072",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2119099321178244072 | articles/drafts http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2119461736713544861",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2119461736713544861 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
