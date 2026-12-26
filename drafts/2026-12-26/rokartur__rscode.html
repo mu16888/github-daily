@@ -1,0 +1,53 @@
+<h1>rscode 适用边界：什么时候能用，什么时候别碰</h1>
+<p>rscode 在 GitHub 上给自己的简介是「Visual Studio Code, rebuilt in Rust」，一行命令就能装好。要不要装，先看它解决什么问题跟你对不对得上。</p>
+<h2>它解决什么问题</h2>
+<p>仓库说明没专门写「为什么要做这个」，能看的只有作者自己那几句话。</p>
+<p>说明开头是这么写的。</p>
+<blockquote><p><a href="https://github.com/rokartur/rscode/releases/latest">Compare RSCode with VS Code and Zed in the latest release notes</a>.</p></blockquote>
+<p>仓库简介就一句。</p>
+<blockquote><p>Visual Studio Code, rebuilt in Rust</p></blockquote>
+<p>挂的标签是 没标，能看出它大概跟什么沾边。</p>
+<h2>这是个什么项目</h2>
+<blockquote><p>Visual Studio Code, rebuilt in Rust</p></blockquote>
+<p>主要用 <strong>Rust</strong> 写，GitHub 上攒了 <strong>16214</strong> 颗星（就是收藏数），用的是 Apache-2.0 协议。<br>协议管的是你能不能拿去商用、改了要不要公开，用之前扫一眼。仓库地址：<a href="https://github.com/rokartur/rscode">rokartur/rscode</a>。</p>
+<h2>能做什么</h2>
+<p>说明里没单列功能清单，能确认的只有仓库简介和这几项。</p>
+<ul><li>作者原话，Visual Studio Code, rebuilt in Rust</li><li>主要用 Rust 写</li><li>标签有 没标</li></ul>
+<h2>新手装起来麻烦吗</h2>
+<p>第一次上手最容易卡在两件事。要不要自己把源码做成能跑的软件，说明里有没有现成命令。这个仓库查到的是这些。</p>
+<ul><li>写了说明文档</li><li>说明写得够长，不是三两句就完事</li><li>写了 Quick Start（快速上手）和怎么装</li><li>有能直接复制的安装命令</li><li>标了 Apache-2.0 协议，用起来有规矩</li><li>16214 颗星，不算冷门</li><li>有对比或基准测试</li><li>有版本变动或迁移说明</li><li>还得另外配服务或密钥才能跑</li></ul>
+<h2>安装教程</h2>
+<p>下面这些命令是仓库说明里现成的，复制下来就能跑。动手前顺手去仓库页面扫一眼，作者可能改过版本。</p>
+<pre><code>brew install --cask rscode</code></pre>
+<pre><code>git clone --branch 1.151.0 --depth 1 https://github.com/microsoft/vscode upstream
+(cd upstream &amp;&amp; npx -y pnpm@12.26.0 install &amp;&amp; npx -y pnpm@12.26.0 run compile)
+cargo install cargo-gc --version 0.2.0 --locked
+bun port/tools/build/build-exthost
+(cd native &amp;&amp; cargo gc build --release -p app)
+native/target/release/rscode</code></pre>
+<p>装不上先别急着重试。看看说明是不是改过命令，再看电脑上装没装它要的环境、版本对不对。</p>
+<h2>装完怎么上手</h2>
+<p>仓库说明里 Quick Start（快速上手）那部分写了这些。</p>
+<p>The [interactive installer](site/install.py) detects your operating system and CPU (x64 or ARM64). It requires curl and Python 3.10+.</p>
+<p><strong>macOS and Linux</strong></p>
+<pre><code class="language-sh">curl -fsSL https://rscode.app/install | python3 -I -</code></pre>
+<p>On Linux, the installer supports APT on Debian 13+ and Ubuntu 24.04+, DNF on Fedora, and AppImage without Nix.</p>
+<p><strong>Windows PowerShell</strong></p>
+<pre><code class="language-powershell">curl.exe -fsSL https://rscode.app/install | py -3 -I -</code></pre>
+<p>The installer shows download progress and checks direct downloads against the SHA-256 digest on GitHub Releases. Set <code>NO_COLOR=1</code> to disable terminal colors.</p>
+<table><thead><tr><th>System</th><th>Installation</th></tr></thead><tbody><tr><td>macOS</td><td>Uses Homebrew when available. Otherwise, verifies the app signature and moves RSCode into Applications.</td></tr><tr><td>Windows</td><td>Checks WinGet for the exact package, then tries Scoop. If neither is available, saves User Setup in Downloads for you to run.</td></tr><tr><td>Linux</td><td>Uses APT on Debian 13+ and Ubuntu 24.04+, DNF on Fedora and Nix on NixOS. On other distributions, choose AppImage, DEB, RPM, Flatpak, Snap or Nix.</td></tr></tbody></table>
+<h2>项目档案</h2>
+<table><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td>仓库</td><td><a href="https://github.com/rokartur/rscode">rokartur/rscode</a></td></tr><tr><td>收藏数</td><td>16214</td></tr><tr><td>主要用什么写</td><td>Rust</td></tr><tr><td>开源协议</td><td>Apache-2.0</td></tr><tr><td>标签</td><td>没标</td></tr><tr><td>创建时间</td><td>2026-11-25</td></tr><tr><td>最近更新</td><td>2026-12-26</td></tr><tr><td>数据记于</td><td>2026-12-26T07:53:08+00:00</td></tr></tbody></table>
+<h2>动手前留意</h2>
+<ul><li>项目还在改，命令隔段时间可能就不一样了。</li><li>Apache-2.0 协议。拿去商用或者改了再发，先看条款让不让。</li></ul>
+<h2>常见问题</h2>
+<p><strong>rscode 解决什么问题？</strong></p>
+<p>rscode 在仓库简介里写的是「Visual Studio Code, rebuilt in Rust」。说明里写了缘由的，开头那段就是作者原话；没写的，就看这句简介和标签，别自己脑补。</p>
+<p><strong>rscode 怎么安装？</strong></p>
+<p>把说明里 Install 那段的命令复制下来跑一遍就行。装不上先看说明是不是改过，再看电脑上装没装它要的环境。</p>
+<p><strong>rscode 免费吗？</strong></p>
+<p>仓库标的是 Apache-2.0 协议，代码可以免费用。拿去做生意或者改了再发，先看条款让不让。</p>
+<p><strong>rscode 适合新手吗？</strong></p>
+<p>看两件事就够了。说明里有没有现成安装命令，要不要自己把源码做成软件。星星多不多跟这个没关系。</p>
+<p>---</p>
+<p>rscode 还在改，装之前记得翻一眼仓库说明。</p>

@@ -473,13 +473,22 @@
           "status": "published"
         }
       }
+    },
+    "rokartur/rscode": {
+      "first_date": "2026-12-26",
+      "platforms": {
+        "zhihu": {
+          "url": "https://zhuanlan.zhihu.com/p/2120185438833059599",
+          "at": "2026-12-26T07:53:39+00:00",
+          "status": "published"
+        }
+      }
     }
   },
   "schedule": {
-    "last_dispatched": "2026-12-25",
+    "last_dispatched": "2026-12-26",
     "last_mode": "live",
     "history": [
-      "2026-12-12",
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
@@ -492,7 +501,8 @@
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ]
   }
 }

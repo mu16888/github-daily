@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "picked": 1,
   "dry_run": false,
   "publish_enabled": true,
@@ -11,43 +11,39 @@
   },
   "drafts": [
     {
-      "repo": "arc53/DocsGPT",
-      "title": "DocsGPT 适用边界：什么时候能用，什么时候别碰",
+      "repo": "rokartur/rscode",
+      "title": "rscode 适用边界：什么时候能用，什么时候别碰",
       "platform_titles": {
-        "zhihu": "开源工具 DocsGPT，适合哪些场景",
-        "juejin": "DocsGPT 的 MIT 与依赖，决定它能不能进生产",
-        "csdn": "DocsGPT 的 MIT 协议与依赖，比「MCP server 接口」更该先查"
+        "zhihu": "rscode：一个能直接用的开源工具",
+        "juejin": "rscode 更新到 2026-12-26，旧的接入结论要重算",
+        "csdn": "rscode 的 Rust 实现，决定了哪些场景用不上"
       },
-      "keywords": [
-        "AI",
-        "大模型",
-        "Python"
-      ],
+      "keywords": [],
       "score": 12,
       "files": [
-        "drafts/2026-12-25/arc53__DocsGPT.md",
-        "drafts/2026-12-25/arc53__DocsGPT.html",
-        "drafts/2026-12-25/rewrite/arc53__DocsGPT.zhihu.md",
-        "drafts/2026-12-25/rewrite/arc53__DocsGPT.juejin.md",
-        "drafts/2026-12-25/rewrite/arc53__DocsGPT.csdn.md",
-        "drafts/2026-12-25/rewrite/arc53__DocsGPT.wechat.md",
-        "drafts/2026-12-25/rewrite/arc53__DocsGPT.toutiao.md"
+        "drafts/2026-12-26/rokartur__rscode.md",
+        "drafts/2026-12-26/rokartur__rscode.html",
+        "drafts/2026-12-26/rewrite/rokartur__rscode.zhihu.md",
+        "drafts/2026-12-26/rewrite/rokartur__rscode.juejin.md",
+        "drafts/2026-12-26/rewrite/rokartur__rscode.csdn.md",
+        "drafts/2026-12-26/rewrite/rokartur__rscode.wechat.md",
+        "drafts/2026-12-26/rewrite/rokartur__rscode.toutiao.md"
       ],
       "content_source": "rewrite",
       "topic": {
-        "id": "before_after",
-        "hook_type": "前后对比",
-        "opening_index": 1,
+        "id": "takeaway_list",
+        "hook_type": "清单 / 实操",
+        "opening_index": 2,
         "sections": [
           "judgement",
           "what",
           "takeaway",
-          "boundary",
           "first_step",
+          "boundary",
           "labels"
         ],
-        "source_query": "topic:developer-tools stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
-        "date": "2026-12-25"
+        "source_query": "topic:cli stars:{stars_min}..{stars_max} archived:false fork:false pushed:>{recent}",
+        "date": "2026-12-26"
       },
       "rewrite_guard_ok": true
     }
@@ -56,8 +52,8 @@
     {
       "platform": "zhihu",
       "status": "published",
-      "url": "https://zhuanlan.zhihu.com/p/2119828217230119882",
-      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2119828217230119882 | articles/drafts http=200 | v4/content/publish http=200",
+      "url": "https://zhuanlan.zhihu.com/p/2120185438833059599",
+      "detail": "最终 URL=https://zhuanlan.zhihu.com/p/2120185438833059599 | articles/drafts http=200 | v4/content/publish http=200",
       "http_status": null
     }
   ],
